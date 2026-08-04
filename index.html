@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11110f" />
+    <meta
+      name="description"
+      content="Santo Ofício Barbearia: cortes autorais, barba clássica e cuidado masculino no coração de Curitiba."
+    />
+    <title>Santo Ofício | Barbearia Autoral em Curitiba</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta
+      property="og:title"
+      content="Santo Ofício | Barbearia Autoral em Curitiba"
+    />
+    <meta
+      property="og:description"
+      content="Cortes autorais, barba clássica e cuidado masculino no coração de Curitiba."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&h=630&q=88"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.pexels.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Barbershop",
+        "name": "Santo Ofício Barbearia",
+        "description": "Cortes autorais, barba clássica e cuidado masculino em Curitiba.",
+        "telephone": "+55 41 99999-2016",
+        "priceRange": "R$ 38 - R$ 125",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Comendador Araújo, 731",
+          "addressLocality": "Curitiba",
+          "addressRegion": "PR",
+          "addressCountry": "BR"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="wordmark" href="#inicio" aria-label="Santo Ofício, início">
+        <span>Santo</span>
+        <span>Ofício</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        data-menu-toggle
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav
+        class="main-nav"
+        id="main-navigation"
+        aria-label="Navegação principal"
+        data-navigation
+      >
+        <a href="#servicos">Serviços</a>
+        <a href="#manifesto">A casa</a>
+        <a href="#barbeiros">Barbeiros</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="header-booking" href="#agendamento">
+        <span>Agendar horário</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="kicker">Barbearia autoral · Curitiba</p>
+          <h1>Seu estilo,<br />no ponto.</h1>
+          <p class="hero-intro">
+            Técnica precisa, conversa franca e o tempo necessário para você sair
+            melhor do que entrou.
+          </p>
+          <a class="text-link light" href="#servicos">
+            Conheça nossos serviços <span aria-hidden="true">→</span>
+          </a>
+          <div class="hero-signature" aria-label="Desde 2016">
+            <span>Desde</span>
+            <strong>2016</strong>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=88"
+            alt="Barbeiro realizando um corte com atenção aos detalhes"
+            fetchpriority="high"
+          />
+          <div class="availability-card">
+            <span class="availability-dot" aria-hidden="true"></span>
+            <div>
+              <small>Agenda de hoje</small>
+              <strong>3 horários livres</strong>
+            </div>
+            <a href="#agendamento" aria-label="Ver horários disponíveis">→</a>
+          </div>
+          <p class="vertical-note">Rua Comendador Araújo, 731</p>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Diferenciais da barbearia">
+        <p><strong>4,9</strong> no Google</p>
+        <span aria-hidden="true"></span>
+        <p><strong>+18 mil</strong> cortes realizados</p>
+        <span aria-hidden="true"></span>
+        <p><strong>Seg a sáb</strong> das 9h às 20h</p>
+        <span aria-hidden="true"></span>
+        <p><strong>Estacionamento</strong> conveniado</p>
+      </section>
+
+      <section class="services section-shell" id="servicos">
+        <div class="section-label">
+          <span>01</span>
+          <p>Serviços & valores</p>
+        </div>
+
+        <div class="services-content">
+          <div class="section-heading">
+            <p class="kicker dark">Feito sem pressa</p>
+            <h2>O essencial,<br /><em>muito bem feito.</em></h2>
+            <p>
+              Cada atendimento começa entendendo sua rotina, seu cabelo e como
+              você gosta de se ver.
+            </p>
+          </div>
+
+          <div class="service-list">
+            <article class="service-item">
+              <div class="service-index">01</div>
+              <div>
+                <h3>Corte Santo Ofício</h3>
+                <p>Consultoria, lavagem, corte e finalização.</p>
+              </div>
+              <div class="service-meta">
+                <span>45 min</span>
+                <strong>R$ 78</strong>
+              </div>
+              <button
+                type="button"
+                data-service="Corte Santo Ofício"
+                aria-label="Agendar Corte Santo Ofício"
+              >
+                +
+              </button>
+            </article>
+
+            <article class="service-item">
+              <div class="service-index">02</div>
+              <div>
+                <h3>Barba à navalha</h3>
+                <p>Toalha quente, desenho, navalha e hidratação.</p>
+              </div>
+              <div class="service-meta">
+                <span>35 min</span>
+                <strong>R$ 58</strong>
+              </div>
+              <button
+                type="button"
+                data-service="Barba à navalha"
+                aria-label="Agendar Barba à navalha"
+              >
+                +
+              </button>
+            </article>
+
+            <article class="service-item featured-service">
+              <div class="service-index">03</div>
+              <div>
+                <p class="service-tag">Mais pedido</p>
+                <h3>Corte + barba</h3>
+                <p>Experiência completa, da lavagem ao último detalhe.</p>
+              </div>
+              <div class="service-meta">
+                <span>75 min</span>
+                <strong>R$ 125</strong>
+              </div>
+              <button
+                type="button"
+                data-service="Corte + barba"
+                aria-label="Agendar Corte e barba"
+              >
+                +
+              </button>
+            </article>
+
+            <article class="service-item">
+              <div class="service-index">04</div>
+              <div>
+                <h3>Acabamento</h3>
+                <p>Contornos, pezinho e ajuste entre cortes.</p>
+              </div>
+              <div class="service-meta">
+                <span>20 min</span>
+                <strong>R$ 38</strong>
+              </div>
+              <button
+                type="button"
+                data-service="Acabamento"
+                aria-label="Agendar Acabamento"
+              >
+                +
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="manifesto" id="manifesto">
+        <div class="manifesto-photo photo-main">
+          <img
+            src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=86"
+            alt="Interior da barbearia durante um atendimento"
+            loading="lazy"
+          />
+        </div>
+        <div class="manifesto-copy">
+          <div class="section-label light-label">
+            <span>02</span>
+            <p>A casa</p>
+          </div>
+          <blockquote>
+            “Não seguimos tendências.<br />Encontramos o corte que faz sentido
+            <em>para você.</em>”
+          </blockquote>
+          <p>
+            A Santo Ofício nasceu da ideia de fazer menos, melhor. Uma cadeira
+            por profissional, horário respeitado e atenção inteira em cada
+            atendimento.
+          </p>
+          <a class="text-link light" href="#barbeiros"
+            >Conheça quem faz <span aria-hidden="true">→</span></a
+          >
+        </div>
+        <div class="manifesto-photo photo-detail">
+          <img
+            src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=86"
+            alt="Detalhe do acabamento de um corte masculino"
+            loading="lazy"
+          />
+          <p>Precisão em cada detalhe</p>
+        </div>
+      </section>
+
+      <section class="barbers section-shell" id="barbeiros">
+        <div class="section-label">
+          <span>03</span>
+          <p>Quem faz</p>
+        </div>
+        <div class="barbers-content">
+          <div class="barbers-heading">
+            <h2>Três estilos.<br />Um mesmo ofício.</h2>
+            <p>
+              Escolha seu barbeiro ou conte o que procura e indicamos o
+              profissional ideal.
+            </p>
+          </div>
+
+          <div class="barber-grid">
+            <article class="barber-card">
+              <div class="barber-photo">
+                <img
+                  src="https://images.pexels.com/photos/1805600/pexels-photo-1805600.jpeg?auto=compress&cs=tinysrgb&w=900"
+                  alt="Barbeiro trabalhando em um corte clássico com tesoura"
+                  loading="lazy"
+                />
+                <a href="#agendamento" data-barber="Miguel Nunes"
+                  >Agendar com Miguel</a
+                >
+              </div>
+              <div class="barber-info">
+                <div>
+                  <span>01</span>
+                  <h3>Miguel Nunes</h3>
+                </div>
+                <p>Clássicos · Tesoura · Barba</p>
+              </div>
+            </article>
+
+            <article class="barber-card barber-card-offset">
+              <div class="barber-photo">
+                <img
+                  src="https://images.unsplash.com/photo-1622296089863-eb7fc530daa8?auto=format&fit=crop&w=900&q=86"
+                  alt="Caio Moreira, barbeiro especialista em degradês"
+                  loading="lazy"
+                />
+                <a href="#agendamento" data-barber="Caio Moreira"
+                  >Agendar com Caio</a
+                >
+              </div>
+              <div class="barber-info">
+                <div>
+                  <span>02</span>
+                  <h3>Caio Moreira</h3>
+                </div>
+                <p>Degradê · Textura · Acabamento</p>
+              </div>
+            </article>
+
+            <article class="barber-card">
+              <div class="barber-photo">
+                <img
+                  src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=86"
+                  alt="João Vitor, barbeiro especialista em visagismo"
+                  loading="lazy"
+                />
+                <a href="#agendamento" data-barber="João Vitor"
+                  >Agendar com João</a
+                >
+              </div>
+              <div class="barber-info">
+                <div>
+                  <span>03</span>
+                  <h3>João Vitor</h3>
+                </div>
+                <p>Visagismo · Cachos · Transformação</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial" aria-label="Depoimento de cliente">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <blockquote>
+          Finalmente encontrei uma barbearia que entende o que eu peço e entrega
+          o mesmo resultado
+          <em>toda vez.</em>
+        </blockquote>
+        <div class="testimonial-author">
+          <img
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80"
+            alt="Retrato de Bruno Martins"
+            loading="lazy"
+          />
+          <div>
+            <strong>Bruno Martins</strong><span>Cliente há 4 anos</span>
+          </div>
+        </div>
+        <p class="testimonial-rating" aria-label="Cinco estrelas">
+          ★★★★★ <span>5,0 no Google</span>
+        </p>
+      </section>
+
+      <section class="booking" id="agendamento">
+        <div class="booking-intro">
+          <div class="section-label light-label">
+            <span>04</span>
+            <p>Agendamento</p>
+          </div>
+          <p class="kicker">Seu horário, sem espera</p>
+          <h2>Reserve sua<br /><em>cadeira.</em></h2>
+          <p>
+            Escolha o serviço e o melhor dia. A confirmação chega direto no seu
+            WhatsApp.
+          </p>
+          <div class="booking-contact">
+            <span>Prefere falar com a gente?</span>
+            <a
+              href="https://wa.me/5541999992016"
+              target="_blank"
+              rel="noreferrer"
+              >(41) 99999-2016 ↗</a
+            >
+          </div>
+        </div>
+
+        <form class="booking-form" data-booking-form>
+          <div class="form-row">
+            <label>
+              <span>Seu nome</span>
+              <input
+                type="text"
+                name="name"
+                placeholder="Como podemos te chamar?"
+                autocomplete="name"
+                required
+              />
+            </label>
+            <label>
+              <span>WhatsApp</span>
+              <input
+                type="tel"
+                name="phone"
+                placeholder="(41) 99999-9999"
+                autocomplete="tel"
+                required
+              />
+            </label>
+          </div>
+          <label>
+            <span>Serviço</span>
+            <select name="service" data-service-select required>
+              <option value="">Selecione uma opção</option>
+              <option>Corte Santo Ofício</option>
+              <option>Barba à navalha</option>
+              <option>Corte + barba</option>
+              <option>Acabamento</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>
+              <span>Profissional</span>
+              <select name="barber" data-barber-select>
+                <option value="">Sem preferência</option>
+                <option>Miguel Nunes</option>
+                <option>Caio Moreira</option>
+                <option>João Vitor</option>
+              </select>
+            </label>
+            <label>
+              <span>Melhor dia</span>
+              <input type="date" name="date" data-date required />
+            </label>
+          </div>
+          <button class="booking-submit" type="submit">
+            <span>Solicitar agendamento</span><span aria-hidden="true">→</span>
+          </button>
+          <p class="form-note">
+            Sem pagamento antecipado. Confirmação em até 10 minutos.
+          </p>
+          <p
+            class="form-status"
+            role="status"
+            aria-live="polite"
+            data-form-status
+          ></p>
+        </form>
+      </section>
+
+      <section class="location" id="contato">
+        <div class="location-image">
+          <img
+            src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1400&q=86"
+            alt="Ambiente interno da Santo Ofício Barbearia"
+            loading="lazy"
+          />
+          <p>Um respiro no centro da cidade.</p>
+        </div>
+        <div class="location-info">
+          <p class="kicker dark">Onde estamos</p>
+          <h2>Centro,<br />Curitiba.</h2>
+          <address>
+            Rua Comendador Araújo, 731<br />Batel · Curitiba, PR
+          </address>
+          <a
+            class="text-link dark-link"
+            href="https://www.google.com/maps/search/?api=1&query=Rua+Comendador+Araujo+731+Curitiba"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Abrir no Google Maps <span aria-hidden="true">↗</span>
+          </a>
+          <div class="hours">
+            <div><span>Segunda a sexta</span><strong>9h — 20h</strong></div>
+            <div><span>Sábado</span><strong>9h — 18h</strong></div>
+            <div><span>Domingo</span><strong>Fechado</strong></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-top">
+        <a class="footer-wordmark" href="#inicio">Santo Ofício</a>
+        <p>Corte bom não chama atenção.<br />Ele faz você chamar.</p>
+        <div class="footer-social">
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Instagram da Santo Ofício"
+            >Instagram ↗</a
+          >
+          <a href="https://wa.me/5541999992016" target="_blank" rel="noreferrer"
+            >WhatsApp ↗</a
+          >
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> Santo Ofício Barbearia</span>
+        <a href="#inicio">Voltar ao topo ↑</a>
+      </div>
+    </footer>
+
+    <a
+      class="floating-booking"
+      href="https://wa.me/5541999992016?text=Olá!%20Quero%20agendar%20um%20horário."
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Agendar pelo WhatsApp"
+    >
+      <span>Agendar</span>
+      <span aria-hidden="true">↗</span>
+    </a>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

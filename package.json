@@ -1,0 +1,13 @@
+{
+  "name": "barbearia-premium-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional responsivo para a Santo Ofício Barbearia.",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
