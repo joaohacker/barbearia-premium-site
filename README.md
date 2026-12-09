@@ -21,6 +21,18 @@ npm start
 
 O site ficará disponível no endereço exibido pelo terminal.
 
+## Testes
+
+Com Node.js 18 ou superior, execute:
+
+```bash
+npm test
+```
+
+Os testes usam o executor nativo do Node.js e verificam se o servidor responde
+com HTTP 400 a URLs malformadas sem encerrar o processo, além de preservar o
+atendimento de arquivos válidos e as respostas HTTP 404.
+
 ## Personalização
 
 Antes de colocar o site em produção, atualize em `index.html` o nome da empresa, telefone, endereço, Instagram, preços e profissionais. O número do WhatsApp também aparece em `script.js`.

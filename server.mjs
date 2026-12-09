@@ -15,9 +15,18 @@ const mimeTypes = {
 };
 
 createServer(async (request, response) => {
-  const pathname = decodeURIComponent(
-    new URL(request.url, "http://localhost").pathname,
-  );
+  let pathname;
+
+  try {
+    pathname = decodeURIComponent(
+      new URL(request.url, "http://localhost").pathname,
+    );
+  } catch {
+    response.writeHead(400, { "Content-Type": "text/plain; charset=utf-8" });
+    response.end("Requisição inválida");
+    return;
+  }
+
   const relativePath = normalize(pathname).replace(/^([/\\])+/, "");
   let filePath = join(root, relativePath || "index.html");
 

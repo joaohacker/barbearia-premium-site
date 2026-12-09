@@ -5,6 +5,7 @@
   "description": "Site institucional responsivo para a Santo Ofício Barbearia.",
   "scripts": {
     "start": "node server.mjs",
+    "test": "node --test",
     "check": "prettier --check ."
   },
   "devDependencies": {
